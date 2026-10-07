@@ -11,7 +11,7 @@ cv:
       username: pabloportaslopez
   sections:
     about_me:
-      - Undergraduate student in Computer Engineering at UDC, currently on an Erasmus exchange at Linnaeus University. Passionate about software development and open source. Problem-solving oriented, with strong adaptability and teamwork skills. Looking to add value by building efficient solutions.
+      - I am a Computer Engineering student at UDC, specializing in Computing. I completed an Erasmus exchange at Linnaeus University. I am passionate about software development and open source, and I enjoy building things that bring real value to the world.
     skills:
       - label: Programming Languages
         details: C (Advanced), Java (Intermediate), Python (Intermediate), JavaScript, TypeScript, OCaml
@@ -41,6 +41,12 @@ cv:
         highlights:
           - "Grade: 9.05/10"
     projects:
+      - name: "[Pásame Exámenes](https://pe.pablopl.dev)"
+        summary: Frontend Developer & Maintainer. Web platform for practicing questions by topic or exam and tracking answers, scores, and progress for courses at the Faculty of Computer Science of A Coruña (FIC). Available in Spanish, Galician, and English.
+        highlights:
+          - Built with React, TanStack Start, TanStack Router, Vite, and TypeScript.
+          - Questions support Markdown, formulas, and multimedia.
+          - More than 1,400 views in two months.
       - name: "[RealOrAI](https://github.com/TeenBiscuits/RealOrAI)"
         summary: Fullstack Developer. Multiplayer game where players must distinguish between real and AI-generated photographs.
         start_date: 2025-12
@@ -84,6 +90,12 @@ cv:
         start_date: 2025-07
         end_date: 2025-08
     volunteering:
+      - company: GPUL (Linux Programmers and Users Group)
+        position: Volunteer
+        start_date: 2026-09
+        end_date: present
+        highlights:
+          - Member of the organizing team for HackUDC, Galicia's largest student hackathon.
       - company: Spanish Red Cross
         position: Volunteer (Relief and Emergencies)
         location: A Coruña, Spain

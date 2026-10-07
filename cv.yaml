@@ -11,7 +11,7 @@ cv:
       username: pabloportaslopez
   sections:
     sobre_mi:
-      - Estudiante de Grado en Ingeniería Informática en la UDC, actualmente de Erasmus en la Linnaeus University. Apasionado por el desarrollo de software y el código abierto. Orientado a la resolución de problemas técnicos, con gran capacidad de adaptación y trabajo en equipo. Busco aportar valor mediante la creación de soluciones eficientes.
+      - Soy estudiante del Grado en Ingeniería Informática, con mención en Computación, en la UDC. Realicé un Erasmus en Linnaeus University. Me apasionan el desarrollo de software y el código abierto, y disfruto creando cosas que aporten valor real al mundo.
     habilidades:
       - label: Lenguajes de Programación
         details: C (Avanzado), Java (Intermedio), Python (Intermedio), JavaScript, TypeScript, OCaml
@@ -41,6 +41,12 @@ cv:
         highlights:
           - "Nota: 9,05"
     proyectos:
+      - name: "[Pásame Exámenes](https://pe.pablopl.dev)"
+        summary: Desarrollador Frontend y Mantenedor. Plataforma web para practicar preguntas por tema o examen y consultar respuestas, puntuación y progreso en asignaturas de la Facultade de Informática da Coruña (FIC). Disponible en español, gallego e inglés.
+        highlights:
+          - Desarrollada con React, TanStack Start, TanStack Router, Vite y TypeScript.
+          - Las preguntas admiten Markdown, fórmulas y contenido multimedia.
+          - Más de 1.400 vistas en dos meses.
       - name: "[RealOrAI](https://github.com/TeenBiscuits/RealOrAI)"
         summary: Desarrollador Fullstack. Juego multijugador en el que los jugadores deben distinguir entre fotografías reales y generadas por IA.
         start_date: 2025-12
@@ -87,6 +93,12 @@ cv:
         start_date: 2025-07
         end_date: 2025-08
     voluntariado:
+      - company: GPUL (Grupo de Programadores y Usuarios de Linux)
+        position: Voluntario
+        start_date: 2026-09
+        end_date: present
+        highlights:
+          - Miembro del equipo organizador de HackUDC, la mayor hackathon estudiantil de Galicia
       - company: Cruz Roja Española
         position: Voluntario (Socorros y Emergencias)
         location: A Coruña, España
