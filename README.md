@@ -12,6 +12,16 @@ Mi currículum vitae **automatizado** mantenido en formato YAML y generado usand
 
 ---
 
+## Migración a la web personal
+
+Cuando la nueva web esté publicada en `www.pablopl.dev`, importa
+[`cloudflare-redirects.csv`](cloudflare-redirects.csv) en **Bulk Redirects** de
+Cloudflare y activa una regla que use esa lista. El registro DNS de
+`cv.pablopl.dev` debe seguir pasando por el proxy de Cloudflare.
+
+Cloudflare devolverá los 301 de las páginas y los PDF antiguos, conservando los
+parámetros de consulta. GitHub Pages seguirá sirviendo las demás rutas del CV.
+
 ## Desarrollo Local
 
 Para visualizar y compilar los PDFs en tu entorno local, es recomendable tener instalado [`uv`](https://docs.astral.sh/uv/) y usar los comandos definidos en el `Makefile`. 
