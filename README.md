@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> El contenido de este repositoirio fue migrado a [TeenBiscuits/Personal](https://github.com/TeenBiscuits/Personal)
+
 # Curriculum Vitæ
 [![RenderCV](https://img.shields.io/badge/RenderCV-v2.8-blue?logo=python&logoColor=white)](https://github.com/rendercv/rendercv)
 [![pages-build-deployment](https://github.com/TeenBiscuits/CV/actions/workflows/pages/pages-build-deployment/badge.svg?branch=build)](https://github.com/TeenBiscuits/CV/actions/workflows/pages/pages-build-deployment)
@@ -11,16 +14,6 @@ Mi currículum vitae **automatizado** mantenido en formato YAML y generado usand
 |[cv.pablopl.dev](https://cv.pablopl.dev)|[cv.pablopl.dev/es](https://cv.pablopl.dev/es)|[cv.pablopl.dev/en](https://cv.pablopl.dev/en)|
 
 ---
-
-## Migración a la web personal
-
-Cuando la nueva web esté publicada en `www.pablopl.dev`, importa
-[`cloudflare-redirects.csv`](cloudflare-redirects.csv) en **Bulk Redirects** de
-Cloudflare y activa una regla que use esa lista. El registro DNS de
-`cv.pablopl.dev` debe seguir pasando por el proxy de Cloudflare.
-
-Cloudflare devolverá los 301 de las páginas y los PDF antiguos, conservando los
-parámetros de consulta. GitHub Pages seguirá sirviendo las demás rutas del CV.
 
 ## Desarrollo Local
 
